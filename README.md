@@ -19,6 +19,7 @@ Stores one successfully registered account for login.
 
 
 ** Login **
+
 Accepts a username and password.
 Verifies credentials against the registered account.
 Uses the logged-in user's cellphone number as the message sender number.
@@ -26,6 +27,7 @@ Requires registration before login.
 
 
 ** Messaging **
+
 Prompts user for a recipient cellphone number and message.
 Repeatedly prompts until the recipient number is valid.
 Limits messages to 250 characters.
@@ -35,7 +37,9 @@ Text
 <first 2 characters of ID>:<message number>:<FIRSTLETTERS><LASTLETTERS>
 Supports sending, disregarding, deleting, and storing messages.
 
+
 ** Stored-Message Tools **
+
 The stored-message menu can:
 
 Display senders and recipients
