@@ -3,7 +3,7 @@ QuickChat App
 QuickChat is a Java console chat application for registering a local user, logging in, and creating, sending, 
 storing, searching, and reporting text messages. It uses a menu-driven terminal interface, Maven, and JUnit 5.
 
-The application has no network or database dependency. Account and message state is held in memory while the program is running.
+The application has no network or database dependency. Account and message state is held in memory(Arrays) while the program is running.
 
 <> Features:
 
