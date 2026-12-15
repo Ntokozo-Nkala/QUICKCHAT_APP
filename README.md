@@ -6,7 +6,9 @@ storing, searching, and reporting text messages. It uses a menu-driven terminal 
 The application has no network or database dependency. Account and message state is held in memory while the program is running.
 
 <> Features:
+
 ** Account Registration **
+
 Collects a user's first name, surname, username, password, and cellphone number.
 Requires usernames to contain an underscore and be no more than five characters.
 Requires passwords to contain:
